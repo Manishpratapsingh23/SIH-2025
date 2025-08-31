@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situation Reaction Test Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="start-screen">
+        <h1>Situation Reaction Test</h1>
+        <label for="email">Enter your Gmail:</label>
+        <input type="email" id="email" required>
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <div id="quiz" style="display: none;">
+        <div id="timer">15</div>
+        <img id="scenario" style="display: none; max-width: 100%; height: auto; margin-bottom: 20px;">
+        <h2 id="question" style="display: none;"></h2>
+        <div id="options"></div>
+    </div>
+
+    <div id="end-screen" style="display: none;">
+        <h2>Your Score: <span id="score"></span></h2>
+        <p>Results have been downloaded as JSON.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
